@@ -37,3 +37,4 @@ npm run dev
 - Safe to commit (avoid committing `.env`).
 
 Enjoy!
+"# figma-llm-finance-tracker" 
